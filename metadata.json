@@ -1,0 +1,8 @@
+{
+  "name": "Professional Portfolio",
+  "description": "A high-performance modern developer and designer portfolio with real-time customization, fluid interactive sections, smooth scrolling, and dynamic elements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
